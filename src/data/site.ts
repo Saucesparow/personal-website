@@ -3,7 +3,7 @@ import type { CaseStudy, Job, ServiceCard, Testimonial } from '../types';
 export const PORTFOLIO_URL =
   'https://drive.google.com/drive/folders/1h8Z6_MNBSo390TjfG3YuLtu3iBedoGRt?usp=sharing';
 export const RESUME_URL =
-  'https://drive.google.com/file/d/1DoNjS3qRwZEEwGRLMya9dugv-Ldg1zJl/view';
+  'https://drive.google.com/file/d/1__t8-eevNs00Fb4aB_BWmjgEr2P67Qru/view?usp=sharing';
 export const CALENDLY_URL = 'https://calendly.com/desolocthelbert3/30min';
 export const EMAIL = 'desolocthelbert3@gmail.com';
 export const PHONE = '+63 961 083 2490';
